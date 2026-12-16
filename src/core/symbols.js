@@ -12,7 +12,7 @@ export const SYMBOLS = [
 ];
 
 export function makeSymbol(kind, size, cx, cy) {
-  let p = [];
+  let p;
   if (kind === 'star') {
     const pts = [];
     for (let i = 0; i < 10; i++) {

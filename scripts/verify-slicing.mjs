@@ -50,7 +50,7 @@ for (const style of Object.keys(STYLES))
       fs.writeFileSync(file, to3MF(r.mesh.tris, { title: style, bedCenter: [90, 90] }));
       const out = path.join(work, `out-${rows.length}`);
       fs.mkdirSync(out);
-      let log = '',
+      let log,
         ok = true;
       try {
         log = execFileSync(
@@ -103,7 +103,6 @@ for (const style of Object.keys(STYLES))
         row.timeRatio = row.slicer.minutes / row.model.minutes;
         row.layerOk = row.slicer.layers === row.model.layers;
       } else {
-        ok = false;
         row.ok = false;
         row.log = log.slice(-300);
       }
