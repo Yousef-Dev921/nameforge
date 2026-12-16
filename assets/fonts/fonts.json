@@ -1,0 +1,98 @@
+[
+  {
+    "id": "cairo",
+    "name": "Cairo Bold",
+    "file": "cairo.ttf",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2009 The Cairo Project Authors (https://github.com/Gue3bara/Cairo)",
+    "fine": false
+  },
+  {
+    "id": "tajawal",
+    "name": "Tajawal Bold",
+    "file": "tajawal.ttf",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2018 Boutros International. (http://www.boutrosfonts.com)",
+    "fine": false
+  },
+  {
+    "id": "mada",
+    "name": "Mada Bold",
+    "file": "mada.ttf",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2015-2022 The Mada Project Authors (https://github.com/aliftype/mada), with Reserved Font Name \"Source\".",
+    "fine": false
+  },
+  {
+    "id": "elmessiri",
+    "name": "El Messiri Bold",
+    "file": "elmessiri.ttf",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2015 The El Messiri Project Authors (https://github.com/Gue3bara/El-Messiri)",
+    "fine": true
+  },
+  {
+    "id": "amiri",
+    "name": "Amiri Bold",
+    "file": "amiri.ttf",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2010-2022 The Amiri Project Authors (https://github.com/aliftype/amiri).",
+    "fine": true
+  },
+  {
+    "id": "reemkufi",
+    "name": "Reem Kufi Bold",
+    "file": "reemkufi.ttf",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2015-2022 The Reem Kufi Project Authors (https://github.com/aliftype/reem-kufi), with Reserved Font Name \"Josefin Sans\".",
+    "fine": true
+  },
+  {
+    "id": "arefruqaa",
+    "name": "Aref Ruqaa Bold",
+    "file": "arefruqaa.ttf",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2015-2020 The Aref Ruqaa Project Authors (https://github.com/alif-type/aref-ruqaa), with Reserved Font Name EURM10.",
+    "fine": false
+  },
+  {
+    "id": "lalezar",
+    "name": "Lalezar",
+    "file": "lalezar.ttf",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2015 The Lalezar Project Authors (https://github.com/BornaIz/Lalezar)",
+    "fine": false
+  },
+  {
+    "id": "rakkas",
+    "name": "Rakkas",
+    "file": "rakkas.ttf",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2016 Zeynep Akay",
+    "fine": true
+  },
+  {
+    "id": "baloo",
+    "name": "Baloo Bhaijaan 2 ExtraBold",
+    "file": "baloo.ttf",
+    "license": "OFL-1.1",
+    "copyright": "﻿Copyright 2019 The Baloo 2 Project Authors (https://github.com/EkType/Baloo2)",
+    "fine": false
+  },
+  {
+    "id": "changa",
+    "name": "Changa ExtraBold",
+    "file": "changa.ttf",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2018 The Changa Project Authors (https://github.com/googlefonts/changa-vf)",
+    "fine": false
+  },
+  {
+    "id": "lemonada",
+    "name": "Lemonada Bold",
+    "file": "lemonada.ttf",
+    "license": "OFL-1.1",
+    "copyright": "Copyright 2011 The Lemonada Project Authors (https://github.com/Gue3bara/Lemonada)",
+    "fine": false
+  }
+]

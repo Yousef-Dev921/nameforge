@@ -1,0 +1,8 @@
+dist
+build
+node_modules
+assets
+package-lock.json
+src/app/sprite.html
+src/app/index.html
+THIRD_PARTY_NOTICES.md

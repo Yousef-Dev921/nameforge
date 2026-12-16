@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'wasm-unsafe-eval' blob:; worker-src blob:; style-src 'unsafe-inline'; img-src data: blob:; font-src 'none'; connect-src http://127.0.0.1:* http://localhost:* data: blob:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="NameForge turns Arabic and Latin names into print-ready 3D models: keychains, bag tags, bookmarks and desk nameplates. Free, offline, open source.">
+<meta name="theme-color" content="#3b5bdb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e1015" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
+<meta property="og:title" content="NameForge — printable names in Arabic & Latin">
+<meta property="og:description" content="Keychains, bag tags, bookmarks and desk nameplates as STL / 3MF. Real Arabic shaping, runs offline.">
+<meta property="og:type" content="website">
+<title>NameForge — printable names in Arabic &amp; Latin</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,/*FAVICON*/">
+<script>
+/* applies the stored theme and language before first paint (no flash, no wrong direction) */
+(function(){try{var H=document.documentElement,t=localStorage.getItem('nf.theme'),l=localStorage.getItem('nf.lang');
+if(t==='light'||t==='dark'||t==='\"light\"'||t==='\"dark\"')H.dataset.theme=t.replace(/"/g,'');else if(matchMedia('(prefers-color-scheme: dark)').matches)H.dataset.theme='dark';
+l=l&&l.replace(/"/g,'');if(l==='ar'||(!l&&(navigator.language||'').toLowerCase().indexOf('ar')===0)){H.lang='ar';H.dir='rtl'}}catch(e){}})();
+</script>
+<style>/*CSS*/</style>
+</head>
+<body>
+/*SPRITE*/
+<a class="skip" href="#main" id="skip">Skip to content</a>
+<div id="app"><noscript>NameForge needs JavaScript. It runs entirely in your browser; nothing is uploaded.</noscript></div>
+<div class="toast-host" id="toasts" role="status" aria-live="polite"></div>
+<script id="worker-src" type="text/plain">/*WORKER*/</script>
+<script type="module">/*JS*/</script>
+</body>
+</html>

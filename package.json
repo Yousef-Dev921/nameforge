@@ -1,0 +1,72 @@
+{
+  "name": "nameforge",
+  "version": "1.0.0",
+  "description": "Printable 3D names for Arabic and Latin text: keychains, bag tags, bookmarks and desk nameplates as STL/3MF. Runs offline in the browser or from the command line.",
+  "main": "src/core/generate.js",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test \"test/*.test.js\"",
+    "dev": "node build.mjs && python3 -m http.server 8137 --directory dist",
+    "cli": "node bin/nameforge.mjs",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "verify:slicing": "node scripts/verify-slicing.mjs",
+    "bridge": "node bin/nameforge-bridge.mjs --serve-app",
+    "check": "npm run lint && npm run format:check && npm test"
+  },
+  "keywords": [
+    "3d-printing",
+    "stl",
+    "3mf",
+    "arabic",
+    "rtl",
+    "keychain",
+    "name-tag",
+    "harfbuzz",
+    "openscad-alternative",
+    "bambu-lab",
+    "stl-generator"
+  ],
+  "author": "Yousef-Dev921",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "bidi-js": "^1.1.0",
+    "clipper-lib": "^6.4.2",
+    "earcut": "^3.2.5",
+    "fflate": "^0.8.4",
+    "harfbuzzjs": "^1.6.4"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "esbuild": "^0.28.2",
+    "eslint": "^9.39.5",
+    "globals": "^17.15.0",
+    "prettier": "^3.10.3",
+    "three": "^0.187.0"
+  },
+  "bin": {
+    "nameforge": "bin/nameforge.mjs",
+    "nameforge-bridge": "bin/nameforge-bridge.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Yousef-Dev921/nameforge.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Yousef-Dev921/nameforge/issues"
+  },
+  "homepage": "https://github.com/Yousef-Dev921/nameforge#readme",
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "src",
+    "bin",
+    "bridge",
+    "assets",
+    "LICENSE",
+    "README.md"
+  ]
+}

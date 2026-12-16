@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.ttf binary
+*.png binary
+*.jpg binary
+*.3mf binary
+*.stl binary
+assets/fonts/licenses/* linguist-vendored
+assets/fonts/* linguist-vendored

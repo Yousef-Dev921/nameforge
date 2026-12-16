@@ -1,0 +1,31 @@
+name: Print problem
+description: A generated part sliced or printed badly
+labels: [printing]
+body:
+  - type: markdown
+    attributes:
+      value: A photo plus your slicer settings helps more than anything else.
+  - type: input
+    id: printer
+    attributes:
+      label: Printer and nozzle
+      placeholder: Bambu Lab A1 mini, 0.4 mm
+    validations: { required: true }
+  - type: input
+    id: slicer
+    attributes:
+      label: Slicer and version
+      placeholder: Bambu Studio 1.10
+    validations: { required: true }
+  - type: textarea
+    id: part
+    attributes:
+      label: Which part?
+      description: Product, style, font, size, the text, and any advanced values you changed.
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes:
+      label: What went wrong?
+      description: Thin letters missing, stringing, weak tab, warping, wrong size...
+    validations: { required: true }
