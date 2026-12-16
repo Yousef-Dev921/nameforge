@@ -95,11 +95,13 @@ printers and nozzles. Suggested slicer settings are in the app (Settings) and in
 
 - 48 automated tests cover shaping, geometry (closed, supportless, inside the plate), exports, plate packing, the CLI and
   the bridge (against mock printers).
-- `npm run verify:slicing` slices parts with OrcaSlicer's command line. The last full run sliced **120 parts with no
-  failures**; filament estimates were within 7 % on average and print-time estimates within 17 %, against a custom
-  A1-mini-like profile rather than Bambu's own presets. Use the calibration factor in Settings for your printer.
+- `npm run verify:slicing` slices parts with Bambu Studio's command line using **Bambu's own A1 mini presets** (0.4 mm nozzle,
+  0.20 mm Standard, Bambu PLA Basic). The last full run sliced **120 parts (10 styles × 4 names × 3 sizes) with no failures**;
+  print-time estimates were within 5 % on average (ratio to the slicer 0.77–1.12) and filament within 10 %. The time model is
+  calibrated for that profile only: use the calibration factor in Settings for other printers. Typical A1 mini times from those
+  slices: Formal keychain 15–23 min, Artistic 7–18, Linked Name 6–12, Crazy 16–27, bag tag 36–57, bookmark ~68, desk nameplate 75–110.
 - **Not verified**: real printer hardware (no part has been printed by the project's tests), the bridge against real
-  printers (only mock servers), Bambu LAN mode, and browsers other than Chromium. Treat the first print of a new design as
+  printers (only mock servers), Bambu LAN mode, and Safari and Firefox. Treat the first print of a new design as
   a test print.
 - Browser storage can be cleared: keep a backup (Settings → Export). The app reminds you after many edits.
 

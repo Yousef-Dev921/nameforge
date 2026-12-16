@@ -20,7 +20,7 @@ export const PRODUCTS = {
   bagtag: {
     id: 'bagtag',
     name: 'Bag tag',
-    timeBudget: 1.8,
+    timeBudget: 3.5,
     styles: ['tagClassic', 'tagEngraved'],
     sizes: { S: { maxW: 46, maxH: 13 }, M: { maxW: 58, maxH: 16 }, L: { maxW: 70, maxH: 19 } },
     lines: 2,
@@ -36,7 +36,7 @@ export const PRODUCTS = {
   bookmark: {
     id: 'bookmark',
     name: 'Bookmark',
-    timeBudget: 1.8,
+    timeBudget: 5,
     styles: ['markClassic', 'markRibbon'],
     sizes: { S: { maxW: 70, maxH: 14 }, M: { maxW: 88, maxH: 17 }, L: { maxW: 104, maxH: 20 } },
     lines: 2,
@@ -52,7 +52,7 @@ export const PRODUCTS = {
   nameplate: {
     id: 'nameplate',
     name: 'Desk nameplate',
-    timeBudget: 4,
+    timeBudget: 7.5,
     styles: ['wedgeRaised', 'wedgeEngraved'],
     sizes: { S: { maxW: 50, maxH: 12 }, M: { maxW: 70, maxH: 15 }, L: { maxW: 90, maxH: 18 } },
     lines: 2,

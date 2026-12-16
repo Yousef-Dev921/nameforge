@@ -37,7 +37,7 @@ in Node), the app is in `src/app`, the optional printer bridge is in `bridge/`.
 - UI strings go through `t()` in both languages; no hard-coded English in the UI.
 - Escape anything user-supplied before it reaches `innerHTML` (`esc()`).
 - Keep the app working offline and from a single file; no runtime network requests.
-- If you change estimates, re-run `npm run verify:slicing` (needs OrcaSlicer) and update the numbers in `docs/printing.md`.
+- If you change estimates, re-run `npm run verify:slicing` (needs Bambu Studio or OrcaSlicer) and update the numbers in `docs/printing.md`.
 
 ## Commits and pull requests
 

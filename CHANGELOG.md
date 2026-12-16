@@ -11,4 +11,4 @@ First public release.
 - Projects library with autosave, undo/redo and JSON backups (IndexedDB).
 - Cost, profit and price tools, orders, PIN-locked customer mode.
 - Optional local bridge for Moonraker, OctoPrint, PrusaLink and (experimental) Bambu LAN.
-- Print-time model fitted to 120 OrcaSlicer runs; slicing verification script.
+- Print-time model fitted to 120 Bambu Studio slices with Bambu's own A1 mini presets (mean error 5 %); slicing verification script (Bambu Studio or OrcaSlicer).
