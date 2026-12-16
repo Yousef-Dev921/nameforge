@@ -21,6 +21,7 @@ export const isConnected = () => bridge.connected;
 const LOCAL = /^http:\/\/(127\.0\.0\.1|localhost)(:\d+)?$/;
 async function api(path, init = {}) {
   const res = await fetch(bridge.url + path, {
+    targetAddressSpace: 'loopback', // lets Chromium show its "local network access" prompt for the hosted page
     ...init,
     headers: { Authorization: `Bearer ${bridge.token}`, ...(init.headers || {}) },
     signal: AbortSignal.timeout(init.timeout || 120000),
@@ -44,7 +45,10 @@ export async function connect(url, token, { remember = true } = {}) {
   }
   Object.assign(bridge, { url, token: token.trim(), error: '' });
   try {
-    const h = await fetch(url + '/api/health', { signal: AbortSignal.timeout(4000) }).then((r) => r.json());
+    const h = await fetch(url + '/api/health', {
+      targetAddressSpace: 'loopback',
+      signal: AbortSignal.timeout(4000),
+    }).then((r) => r.json());
     if (h.name !== 'nameforge-bridge') throw new Error('that is not a NameForge bridge');
     const p = await api('/api/printers');
     bridge.printers = p.printers;

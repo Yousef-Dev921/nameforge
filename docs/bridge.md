@@ -10,8 +10,13 @@ npm run build && npm run bridge        # = node bin/nameforge-bridge.mjs --serve
 # Pairing token: ...   App: http://127.0.0.1:8765/#bridge=<token>
 ```
 
-Open the printed `App:` link (it pairs automatically), or open the hosted app, go to **Printers**, and paste the token. To use the
-hosted app, allow its origin: `node bin/nameforge-bridge.mjs --allow-origin https://yousef-dev921.github.io`.
+Open the printed `App:` link: the app is served by the bridge itself (same origin) and pairs automatically. This is the most
+reliable way and the one the project tests.
+
+You can also use the hosted app: go to **Printers** and paste the token, and start the bridge with
+`node bin/nameforge-bridge.mjs --allow-origin https://yousef-dev921.github.io`. Recent Chromium versions ask permission before a
+public web page may reach devices on your own computer or network; allow it. The bridge sends the CORS and Private Network
+Access headers this needs (checked with curl), but a hosted-page connection has not been verified in a real browser here.
 
 ## Security
 
