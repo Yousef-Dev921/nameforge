@@ -15,8 +15,9 @@ reliable way and the one the project tests.
 
 You can also use the hosted app: go to **Printers** and paste the token, and start the bridge with
 `node bin/nameforge-bridge.mjs --allow-origin https://yousef-dev921.github.io`. Recent Chromium versions ask permission before a
-public web page may reach devices on your own computer or network; allow it. The bridge sends the CORS and Private Network
-Access headers this needs (checked with curl), but a hosted-page connection has not been verified in a real browser here.
+public web page may reach devices on your own computer or network; allow it. Tested: with Chromium 159 (headless) the hosted
+page connected and paired with the bridge once that permission gate was disabled; headless mode cannot show the prompt, so the
+prompt itself has not been seen. Safari and Firefox have not been tested (use the bridge-served link there).
 
 ## Security
 

@@ -44,7 +44,7 @@ test('parts bigger than the plate are reported', () => {
 });
 
 test('merged plate keeps every triangle and lands inside the bed', () => {
-  const meshes = ['Ali', 'Yousef', 'يوسف'].map((text) => gen({ text, style: 'formal' }).mesh.tris);
+  const meshes = ['Ali', 'Omar', 'عمر'].map((text) => gen({ text, style: 'formal' }).mesh.tris);
   const { plates } = arrange(meshes.map(bboxXY), [180, 180]);
   const merged = mergeOnPlate(meshes, plates[0].items);
   assert.equal(

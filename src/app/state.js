@@ -2,12 +2,13 @@
 import { PRODUCTS, STYLES } from '../core/products.js';
 import { DEFAULT_SETTINGS } from '../core/estimate.js';
 import * as store from './storage.js';
+import { getLang } from './i18n.js';
 
 const HISTORY_MAX = 60;
 
 export const defaultJob = () => ({
   product: 'keychain',
-  text: 'سليمان',
+  text: '',
   text2: '',
   size: 'M',
   symbol: 'none',
@@ -129,6 +130,7 @@ function autosave() {
 }
 export async function restoreAutosave() {
   const cur = await store.get('cur');
+  if (!cur) state.job.text = getLang() === 'ar' ? 'نيم فورج' : 'NameForge'; // neutral sample on first visit
   if (cur && typeof cur === 'object')
     state.job = { ...defaultJob(), ...cur, selected: { ...defaultJob().selected, ...(cur.selected || {}) } };
   state.orders = await store.loadOrders();

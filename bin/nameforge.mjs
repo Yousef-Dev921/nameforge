@@ -12,7 +12,7 @@ import { checkManifold } from '../src/core/mesh.js';
 const HELP = `NameForge - printable names for 3D printers
 
 Usage:
-  nameforge --text "Yousef" [options]
+  nameforge --text "Omar" [options]
   nameforge --batch names.txt --plate [options]
 
 Options:

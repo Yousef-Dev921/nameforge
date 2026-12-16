@@ -29,7 +29,7 @@ const quick = args.includes('--quick');
 const jsonOut = args.includes('--json') ? args[args.indexOf('--json') + 1] : '';
 const prof = (n) => path.join(here, 'slicer-profiles', n);
 const rt = createRuntime();
-const names = quick ? ['Yousef', 'يوسف'] : ['Yousef', 'يوسف', 'Sulaiman Al-Qahtani', 'عبدالرحمن بن محمد'];
+const names = quick ? ['Omar', 'عمر'] : ['Omar', 'عمر', 'Layla Al-Qahtani', 'عبدالرحمن بن محمد'];
 const sizes = quick ? ['M'] : ['S', 'M', 'L'];
 const work = fs.mkdtempSync(path.join(os.tmpdir(), 'nf-slice-'));
 const data = path.join(work, 'data');

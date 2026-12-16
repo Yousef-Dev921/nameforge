@@ -47,7 +47,7 @@ override, a simple order list (pending / printing / completed) with CSV export, 
 and PrusaLink printers on your network, and has experimental support for Bambu Lab LAN mode. It can slice with your own
 slicer first.
 
-**Command line**: `node bin/nameforge.mjs --text "Yousef" --style linked` produces the same files without a browser.
+**Command line**: `node bin/nameforge.mjs --text "Omar" --style linked` produces the same files without a browser.
 
 ## Quick start
 
@@ -71,7 +71,7 @@ npm run check        # lint + formatting + tests
 ### Command line
 
 ```bash
-node bin/nameforge.mjs --text "يوسف" --style wedgeRaised --out out/
+node bin/nameforge.mjs --text "عمر" --style wedgeRaised --out out/
 node bin/nameforge.mjs --batch names.txt --plate --printer a1mini      # one 3MF per full plate
 node bin/nameforge.mjs --list-styles
 ```

@@ -5,10 +5,10 @@ import { checkManifold } from '../src/core/mesh.js';
 import { rt, gen, overhangArea } from './helpers.js';
 
 const NAMES = [
-  ['Yousef', ''],
-  ['يوسف', ''],
+  ['Omar', ''],
+  ['عمر', ''],
   ['كن سعيداً Be Happy', ''],
-  ['Sulaiman Al-Qahtani', '0555 123 456'],
+  ['Layla Al-Qahtani', '0555 123 456'],
   ['عبدالرحمن بن محمد', 'الرياض'],
 ];
 
@@ -35,13 +35,13 @@ for (const style of Object.keys(STYLES)) {
 test('every bundled font builds every style without throwing', () => {
   for (const f of rt.fonts)
     for (const style of Object.keys(STYLES)) {
-      assert.doesNotThrow(() => gen({ text: 'Ali يوسف', style, fontId: f.id }), `${f.id} / ${style}`);
+      assert.doesNotThrow(() => gen({ text: 'Ali عمر', style, fontId: f.id }), `${f.id} / ${style}`);
     }
 });
 
 test('keychain is one solid piece in Linked mode', async () => {
   const G = await import('../src/core/geom.js');
-  for (const text of ['Yousef', 'يوسف', 'Ahmed Ali', 'محمد']) {
+  for (const text of ['Omar', 'عمر', 'Ahmed Ali', 'محمد']) {
     const r = gen({ text, style: 'linked', fontId: 'baloo' });
     assert.equal(G.rings(r.slabs[0].region).length, 1, text);
   }

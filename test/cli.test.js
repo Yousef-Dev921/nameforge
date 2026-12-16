@@ -10,7 +10,7 @@ const run = (args) => execFileSync('node', [cli, ...args], { encoding: 'utf8' })
 
 test('CLI writes STL and 3MF for one name', () => {
   const out = fs.mkdtempSync(path.join(os.tmpdir(), 'nf-'));
-  run(['--text', 'يوسف', '--style', 'linked', '--out', out]);
+  run(['--text', 'عمر', '--style', 'linked', '--out', out]);
   assert.deepEqual(
     fs
       .readdirSync(out)
@@ -23,7 +23,7 @@ test('CLI writes STL and 3MF for one name', () => {
 test('CLI batch + plate packs several names into one 3MF', () => {
   const out = fs.mkdtempSync(path.join(os.tmpdir(), 'nf-'));
   const list = path.join(out, 'names.txt');
-  fs.writeFileSync(list, 'Ali\nيوسف\nSulaiman\n');
+  fs.writeFileSync(list, 'Ali\nعمر\nLayla\n');
   run(['--batch', list, '--plate', '--out', out]);
   assert.ok(fs.existsSync(path.join(out, 'plate-1.3mf')));
 });

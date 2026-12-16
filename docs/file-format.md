@@ -8,12 +8,12 @@ All of this lives in your browser (see [architecture](architecture.md#storage)).
 {
   "v": 1,
   "id": "m3k9x2ab",
-  "name": "Yousef keychain",
+  "name": "Omar keychain",
   "updated": 1765890000000,
   "doc": {
     // the "job"
     "product": "keychain",
-    "text": "يوسف",
+    "text": "عمر",
     "text2": "",
     "size": "M",
     "symbol": "none",

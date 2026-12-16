@@ -5,7 +5,7 @@ import { toSTL, to3MF, to3MFParts, toZip } from '../src/core/export.js';
 import { volumeOf } from '../src/core/mesh.js';
 import { gen } from './helpers.js';
 
-const part = () => gen({ text: 'Yousef', style: 'formal' }).mesh.tris;
+const part = () => gen({ text: 'Omar', style: 'formal' }).mesh.tris;
 
 test('binary STL has a consistent header and positive volume', () => {
   const tris = part();
