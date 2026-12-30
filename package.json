@@ -34,7 +34,7 @@
   "dependencies": {
     "bidi-js": "^1.1.0",
     "clipper-lib": "^6.4.2",
-    "earcut": "^3.2.5",
+    "earcut": "^3.3.0",
     "fflate": "^0.8.4",
     "harfbuzzjs": "^1.6.4"
   },
